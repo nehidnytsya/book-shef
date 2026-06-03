@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BookShelf — Книжковий інтернет-магазин</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+
+  <header class="header">
+    <div class="header__container container">
+      <a href="#" class="header__logo">BookShelf</a>
+      <nav class="header__menu menu">
+        <ul class="menu__list">
+          <li class="menu__item"><a href="#" class="menu__link menu__link--active">Головна</a></li>
+          <li class="menu__item"><a href="#" class="menu__link">Новинки</a></li>
+          <li class="menu__item"><a href="#" class="menu__link">Жанри</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="products container">
+      <h1 class="products__title">Популярні книги</h1>
+      
+      <div class="products__grid">
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <img src="images/Tini.jpg" alt="Тіні забутих предків" class="product-card__image">
+          </div>
+          <div class="product-card__content">
+            <span class="product-card__author">Михайло Коцюбинський</span>
+            <h3 class="product-card__name">Тіні забутих предків</h3>
+            <p class="product-card__description">Класична повість про неймовірне та трагічне кохання Івана та Марічки на тлі чарівного світу гуцульських Карпат.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">220 ₴</span>
+              <button class="product-card__button">Купити</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <img src="images/1984.jpg" alt="1984" class="product-card__image">
+          </div>
+          <div class="product-card__content">
+            <span class="product-card__author">Джордж Орвелл</span>
+            <h3 class="product-card__name">1984</h3>
+            <p class="product-card__description">Культовий роман-антиутопія про тоталітарне суспільство, де Великий Брат стежить за кожним твоїм кроком і думкою.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">290 ₴</span>
+              <button class="product-card__button">Купити</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product-card">
+          <div class="product-card__image-wrapper">
+            <img src="images/Witcher.jpg" alt="Відьмак" class="product-card__image">
+          </div>
+          <div class="product-card__content">
+            <span class="product-card__author">Анджей Сапковський</span>
+            <h3 class="product-card__name">Відьмак. Останнє бажання</h3>
+            <p class="product-card__description">Перша частина всесвітньо відомого фентезі-циклу про пригоди відьмака Ґеральта з Рівії, винищувача монстрів.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">350 ₴</span>
+              <button class="product-card__button">Купити</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container container">
+      <div class="footer__info">
+        <p class="footer__text">Гаряча лінія: 0 (800) 000-000</p>
+        <p class="footer__text">Email: book_order@bookshelf.ua</p>
+      </div>
+      <div class="footer__socials">
+        <a href="#" class="footer__social-link">Instagram</a>
+        <a href="#" class="footer__social-link">Facebook</a>
+        <a href="#" class="footer__social-link">Telegram</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
